@@ -1,16 +1,70 @@
-# Going through the method.
-## I use HISAT2 to align 
-RNA-seq mappers need to solve an additional problem that is not encountered in DNA-only alignment: many RNA-seq reads will span introns. The RNA-seq processing captures and sequences mature mRNA molecules, from which introns have been removed by splicing. Thus, a single short read might align to two locations that are separated by 10,000 bp or more (the average human intron length is >6,000 bp, and some introns are >1 Mbp in length). For a typical human RNA-seq data set using 100-bp reads, >35% of the reads will span multiple exons. Aligning these multiexon spanning reads is a much more difficult task than aligning reads contained within one exon.
-## I use a pre-built index
-hisat2-build builds a HISAT2 index from a set of DNA sequences. hisat2-build outputs a set of 6 files with suffixes .1.ht2, .2.ht2, .3.ht2, .4.ht2, .5.ht2, .6.ht2, .7.ht2, and .8.ht2. In the case of a large index these suffixes will have a ht2l termination. These files together constitute the index: they are all that is needed to align reads to that reference. The original sequence FASTA files are no longer used by HISAT2 once the index is built.
+# Looking at read distributions:
 
-Use of Karkkainen's blockwise algorithm allows hisat2-build to trade off between running time and memory usage. hisat2-build has three options governing how it makes this trade: [-p/--packed], --bmax/--bmaxdivn, and --dcv. By default, hisat2-build will automatically search for the settings that yield the best running time without exhausting memory. This behavior can be disabled using the -a/--noauto option.
+using [RSeQC](http://rseqc.sourceforge.net/)
 
-The indexer provides options pertaining to the "shape" of the index, e.g. --offrate governs the fraction of Burrows-Wheeler rows that are "marked" (i.e., the density of the suffix-array sample; see the original FM Index paper for details). All of these options are potentially profitable trade-offs depending on the application. They have been set to defaults that are reasonable for most cases according to our experiments. See Performance tuning for details.
+Provided a BAM/SAM file and reference gene model, this module will calculate how mapped reads were distributed over genome feature (like CDS exon, 5’UTR exon, 3’ UTR exon, Intron, Intergenic regions). When genome features are overlapped (e.g. a region could be annotated as both exon and intron by two different transcripts) , they are prioritize as: CDS exons > UTR exons > Introns > Intergenic regions, for example, if a read was mapped to both CDS exon and intron, it will be assigned to CDS exons.
 
-hisat2-build can generate either small or large indexes. The wrapper will decide which based on the length of the input genome. If the reference does not exceed 4 billion characters but a large index is preferred, the user can specify --large-index to force hisat2-build to build a large index instead.
+“Total Reads”: This does NOT include those QC fail,duplicate and non-primary hit reads
+“Total Tags”: reads spliced once will be counted as 2 tags, reads spliced twice will be counted as 3 tags, etc. And because of this, “Total Tags” >= “Total Reads”
+“Total Assigned Tags”: number of tags that can be unambiguously assigned the 10 groups (see below table).
+Tags assigned to “TSS_up_1kb” were also assigned to “TSS_up_5kb” and “TSS_up_10kb”, tags assigned to “TSS_up_5kb” were also assigned to “TSS_up_10kb”. Therefore, “Total Assigned Tags” = CDS_Exons + 5’UTR_Exons + 3’UTR_Exons + Introns + TSS_up_10kb + TES_down_10kb.
+When assign tags to genome features, each tag is represented by its middle point.
+RSeQC cannot assign those reads that:
 
-The HISAT2 index is based on the FM Index of Ferragina and Manzini, which in turn is based on the Burrows-Wheeler transform. The algorithm used to build the index is based on the blockwise algorithm of Karkkainen.
+hit to intergenic regions that beyond region starting from TSS upstream 10Kb to TES downstream 10Kb.
+hit to regions covered by both 5’UTR and 3’ UTR. This is possible when two head-to-tail transcripts are overlapped in UTR regions.
+hit to regions covered by both TSS upstream 10Kb and TES downstream 10Kb.
 
-build method
-hisat2-build -p 4 genome.fa --snp genome.snp --haplotype genome.haplotype --ss genome.ss --exon genome.exon genome_snp_tran
+
+
+## Yanpings data:
+
+    chela yanping$ read_distribution.py -i rdsh/R_LC3_BULK.sorted.unique.bam -r hg19.bed 
+processing hg19.bed ... Done
+Warning: The index file is older than the data file: rdsh/R_LC3_BULK.sorted.unique.bam.bai
+processing rdsh/R_LC3_BULK.sorted.unique.bam ... Finished
+
+
+|Total Reads|46147695|
+|Total Tags|53356263|
+|Total Assigned Tags|51239930|
+
+
+=====================================================================
+Group               Total_bases         Tag_count           Tags/Kb             
+CDS_Exons           35367275            20346446            575.29            
+5'UTR_Exons         13178587            1767283             134.10            
+3'UTR_Exons         35013574            10785264            308.03            
+Introns             1258468893          15879994            12.62             
+TSS_up_1kb          19441024            131223              6.75              
+TSS_up_5kb          88270261            269856              3.06              
+TSS_up_10kb         162427312           354338              2.18              
+TES_down_1kb        20694477            338482              16.36             
+TES_down_5kb        89389696            1438022             16.09             
+TES_down_10kb       159715494           2106605             13.19             
+=====================================================================
+    chela yanping$ read_distribution.py -i rdsh/R_MT1_33.sorted.unique.bam -r hg19.bed
+processing hg19.bed ... Done
+Warning: The index file is older than the data file: rdsh/R_MT1_33.sorted.unique.bam.bai
+processing rdsh/R_MT1_33.sorted.unique.bam ... Finished
+
+|Total Reads                   |28866667|
+|Total Tags                    |35552106|
+|Total Assigned Tags           |34300149|
+
+
+=====================================================================
+|Group               |Total_bases         |Tag_count           |Tags/Kb             
+CDS_Exons           35367275            19533495            552.30            
+5'UTR_Exons         13178587            1308377             99.28             
+3'UTR_Exons         35013574            6487191             185.28            
+Introns             1258468893          5163649             4.10              
+TSS_up_1kb          19441024            97230               5.00              
+TSS_up_5kb          88270261            175350              1.99              
+TSS_up_10kb         162427312           219460              1.35              
+TES_down_1kb        20694477            363503              17.57             
+TES_down_5kb        89389696            1167192             13.06             
+TES_down_10kb       159715494           1587977             9.94              
+=====================================================================
+
+
