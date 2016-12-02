@@ -24,47 +24,51 @@ processing hg19.bed ... Done
 Warning: The index file is older than the data file: rdsh/R_LC3_BULK.sorted.unique.bam.bai
 processing rdsh/R_LC3_BULK.sorted.unique.bam ... Finished
 
-
+|summary||
+|---|---|
 |Total Reads|46147695|
 |Total Tags|53356263|
 |Total Assigned Tags|51239930|
 
 
-=====================================================================
-Group               Total_bases         Tag_count           Tags/Kb             
-CDS_Exons           35367275            20346446            575.29            
-5'UTR_Exons         13178587            1767283             134.10            
-3'UTR_Exons         35013574            10785264            308.03            
-Introns             1258468893          15879994            12.62             
-TSS_up_1kb          19441024            131223              6.75              
-TSS_up_5kb          88270261            269856              3.06              
-TSS_up_10kb         162427312           354338              2.18              
-TES_down_1kb        20694477            338482              16.36             
-TES_down_5kb        89389696            1438022             16.09             
-TES_down_10kb       159715494           2106605             13.19             
-=====================================================================
+|Group               |Total_bases         |Tag_count           |Tags/Kb|
+|--------------------|--------------------|--------------------|---------|           
+|CDS_Exons           |35367275            |20346446            |575.29   |
+|5'UTR_Exons         |13178587            |1767283             |134.10    |       
+|3'UTR_Exons         |35013574            |10785264            |308.03   |         
+|Introns             |1258468893          |15879994           | 12.62    |         
+|TSS_up_1kb          |19441024            |131223              |6.75     |         
+|TSS_up_5kb          |88270261            |269856             | 3.06      |        
+|TSS_up_10kb         |162427312          | 354338              |2.18     |         
+|TES_down_1kb        |20694477            |338482             | 16.36    |         
+|TES_down_5kb        |89389696            |1438022            | 16.09    |         
+|TES_down_10kb       |159715494           |2106605             |13.19    |         
+
+
     chela yanping$ read_distribution.py -i rdsh/R_MT1_33.sorted.unique.bam -r hg19.bed
 processing hg19.bed ... Done
 Warning: The index file is older than the data file: rdsh/R_MT1_33.sorted.unique.bam.bai
 processing rdsh/R_MT1_33.sorted.unique.bam ... Finished
 
+|summary||
+|---|---|
 |Total Reads                   |28866667|
 |Total Tags                    |35552106|
 |Total Assigned Tags           |34300149|
 
 
-=====================================================================
-|Group               |Total_bases         |Tag_count           |Tags/Kb             
-CDS_Exons           35367275            19533495            552.30            
-5'UTR_Exons         13178587            1308377             99.28             
-3'UTR_Exons         35013574            6487191             185.28            
-Introns             1258468893          5163649             4.10              
-TSS_up_1kb          19441024            97230               5.00              
-TSS_up_5kb          88270261            175350              1.99              
-TSS_up_10kb         162427312           219460              1.35              
-TES_down_1kb        20694477            363503              17.57             
-TES_down_5kb        89389696            1167192             13.06             
-TES_down_10kb       159715494           1587977             9.94              
-=====================================================================
+|Group               |Total_bases         |Tag_count           |Tags/Kb |
+|--------------------|--------------------|--------------------|---------|  
+|CDS_Exons           |35367275            |19533495            |552.30  |         
+|5'UTR_Exons         |13178587            |1308377             |99.28    |         
+|3'UTR_Exons         |35013574           | 6487191             |185.28  |         
+|Introns             |1258468893         | 5163649             |4.10     |         
+|TSS_up_1kb          |19441024            |97230               |5.00    |          
+|TSS_up_5kb          |88270261           | 175350            |  1.99    |         
+|TSS_up_10kb         |162427312          | 219460            |  1.35   |          
+|TES_down_1kb       | 20694477           | 363503              |17.57   |          
+|TES_down_5kb       | 89389696          |  1167192            | 13.06   |          
+|TES_down_10kb      | 159715494        |   1587977           |  9.94     |         
+
 
 
