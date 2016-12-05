@@ -71,4 +71,28 @@ processing rdsh/R_MT1_33.sorted.unique.bam ... Finished
 |TES_down_10kb      | 159715494        |   1587977           |  9.94     |         
 
 
+## Project JB7
+
+### using JB7-B1-IG-13_S35
+
+|Summary||
+|---|---|
+|Total Reads  |                 23517105|
+|Total Tags     |               24308803|
+|Total Assigned Tags|           15565454
+
+
+|Group               |Total_bases         |Tag_count           |Tags/Kb |
+|--------------------|--------------------|--------------------|---------|        
+|CDS_Exons           |38597831            |1542213             |39.96     |       
+|5'UTR_Exons         |17899861           | 244415             | 13.65       |      
+|3'UTR_Exons         |40840862           | 935492             | 22.91       |      
+|Introns             |1314525783         | 10568997            |8.04      |        
+|TSS_up_1kb         | 28450585          |  99193             |  3.49       |       
+|TSS_up_5kb         | 127192599           |564232              |4.44           |   
+|TSS_up_10kb         |231546606          | 1109348           | 4.79            |  
+|TES_down_1kb        |29649117         |   139586            |  4.71              
+|TES_down_5kb       | 127730472          | 641480          |    5.02       |       
+|TES_down_10kb      | 227659677         |  1164989            |5.12     |         
+
 
