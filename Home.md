@@ -96,3 +96,20 @@ processing rdsh/R_MT1_33.sorted.unique.bam ... Finished
 |TES_down_10kb      | 227659677         |  1164989            |5.12     |         
 
 
+
+## Notes from John
+
+###  no difference in QC between Yanping and Ifat project samples.
+
+###  Ifat samples were processed with a 1x 48-sample SMARterv3 kit “box”, and Simon+Anja project samples with a 1x 96-sample SMARTerv3 (more recently = JB8 NextSeq data!)
+### it would be worth checking any if these “JB8” samples to see if the Ifat problem has “disappeared”. -> I’ve attached an email about Simon’s samples in the “JB8” batch in case it helps?
+
+ 
+
+In case you’re ready to “bioinformatics-QC” more of Ifat samples, there are at least 2 other Ifat samples that were MORE “limiting” for the amount of input RNA that IG_13, of which the most limiting are IG_36 and IG_40. There were 3 other Ifat samples that were LESS limiting than IG_13, and these are IG_8, IG_9 and IG_10.
+
+ 
+
+It would be good to know more asap, as this may help instruct my next “controls” for troubleshooting this problem. For the time being, this would at least use some of Yanping and Ifat samples to repeat the SMARTerv3/Nextera-XT processing, but perhaps include Simon and/or Anja samples, if these Simon/Anja samples do not have the Ifat sample problems? Using possibly the same SMARTerv3 kit that was used for Simon+Anja samples?
+
+ 
