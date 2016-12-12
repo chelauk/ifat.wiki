@@ -113,7 +113,7 @@ processing rdsh/R_MT1_33.sorted.unique.bam ... Finished
 |TSS_up_10kb        | 231546606          | 331176             | 1.43      |        
 |TES_down_1kb         | 29649117            | 109556            |  3.70      |        
 |TES_down_5kb       | 127730472           | 362074            |  2.83          |    
-|TES_down_10kb        | 227659677         |  545259              2.40  |
+|TES_down_10kb        | 227659677         |  545259            |  2.40  |
 
 ## Notes from John
 
