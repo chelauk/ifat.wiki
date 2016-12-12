@@ -125,7 +125,8 @@ processing rdsh/R_MT1_33.sorted.unique.bam ... Finished
 |Total Assigned Tags       |    16401949|
 
 
-|Group|              |Total_bases |        |Tag_count          |Tags/Kb    |         
+|Group|              |Total_bases       |Tag_count          |Tags/Kb    | 
+|---------|---------|-------|----------|
 |CDS_Exons           |38597831  |          4934278    |         127.84      |      
 |5'UTR_Exons         |17899861           | 480806             | 26.86        |     
 |3'UTR_Exons         |40840862           | 2676023            | 65.52         |    
