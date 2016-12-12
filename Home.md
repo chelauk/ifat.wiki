@@ -102,6 +102,7 @@ processing rdsh/R_MT1_33.sorted.unique.bam ... Finished
 |Total Reads   |                21031278 |
 |Total Tags    |                23481453 |
 |Total Assigned Tags    |       19998290 |
+
 |Group              | Total_bases        | Tag_count         |  Tags/Kb   |
 |--------------------|--------------------|--------------------|---------|        
 |CDS_Exons           | 38597831            | 6762837             |175.21     |       
