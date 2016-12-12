@@ -143,7 +143,7 @@ processing rdsh/R_MT1_33.sorted.unique.bam ... Finished
 ### JB7-A8-IG-8_S36
 
 |Summary             |                    |
-|--------------------|                    |
+|--------------------|--------------------|
 |Total Reads         |           22057198 |
 |Total Tags          |           25440460 |
 |Total Assigned Tags |           22860857 |
