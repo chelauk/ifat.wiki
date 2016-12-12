@@ -81,9 +81,8 @@ processing rdsh/R_MT1_33.sorted.unique.bam ... Finished
 |Total Tags     |               24308803|
 |Total Assigned Tags|           15565454
 
-
 |Group               |Total_bases         |Tag_count           |Tags/Kb |
-|--------------------|--------------------|--------------------|---------|        
+|--------------------|--------------------|--------------------|---------|     
 |CDS_Exons           |38597831            |1542213             |39.96     |       
 |5'UTR_Exons         |17899861           | 244415             | 13.65       |      
 |3'UTR_Exons         |40840862           | 935492             | 22.91       |      
@@ -96,6 +95,25 @@ processing rdsh/R_MT1_33.sorted.unique.bam ... Finished
 |TES_down_10kb      | 227659677         |  1164989            |5.12     |         
 
 
+### using JB7-C12-IG-36_S31
+
+|Summary||
+|---|---|
+|Total Reads   |                21031278 |
+|Total Tags    |                23481453 |
+|Total Assigned Tags    |       19998290 |
+|Group              | Total_bases        | Tag_count         |  Tags/Kb   |
+|--------------------|--------------------|--------------------|---------|        
+|CDS_Exons           |38597831            |6762837             |175.21     |       
+|5'UTR_Exons         |17899861            |731319              |40.86       |      
+|3'UTR_Exons        | 40840862            |3371824            | 82.56       |      
+|Introns             |1314525783          |8255875            |6.28      |       
+|TSS_up_1kb          |28450585            |46171              | 1.62      |       
+|TSS_up_5kb         | 127192599           |183401             | 1.44        |      
+|TSS_up_10kb        | 231546606          | 331176             | 1.43      |        
+|TES_down_1kb        |29649117            |109556            |  3.70      |        
+|TES_down_5kb       | 127730472           |362074            |  2.83          |    
+|TES_down_10kb       |227659677         |  545259              2.40  |
 
 ## Notes from John
 
