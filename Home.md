@@ -140,7 +140,26 @@ processing rdsh/R_MT1_33.sorted.unique.bam ... Finished
 |TES_down_10kb       | 227659677         | 449067             | 1.97       |     
 
 
+### JB7-A8-IG-8_S36
 
+|Summary             |                    |
+|--------------------|                    |
+|Total Reads         |           22057198 |
+|Total Tags          |           25440460 |
+|Total Assigned Tags |           22860857 |
+
+|Group               |Total_bases         |Tag_count           |Tags/Kb |
+|--------------------|--------------------|--------------------|--------|            
+|CDS_Exons           |38597831            |9578396             |248.16  |           
+|5'UTR_Exons         |17899861            |1030830             |57.59   |       
+|3'UTR_Exons         |40840862            |4647345             |113.79  |          
+|Introns             |1314525783          |6986464             |5.31    |          
+|TSS_up_1kb          |28450585            |42612               |1.50    |          
+|TSS_up_5kb          |127192599           |116466              |0.92    |          
+|TSS_up_10kb         |231546606           |184743              |0.80    |          
+|TES_down_1kb        |29649117            |114178              |3.85    |          
+|TES_down_5kb        |127730472           |321454              |2.52    |          
+|TES_down_10kb       |227659677           |433079              |1.90    | 
 
 ## Notes from John
 
