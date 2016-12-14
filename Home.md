@@ -215,4 +215,4 @@ JB6_N706_S504 (= YPG-9_D6)
 
 JB8-N703-S503 (IG27_C3) __ 
 
-
+IG27 and 26 should be similar from JB7
