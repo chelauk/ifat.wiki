@@ -196,4 +196,23 @@ In case you’re ready to “bioinformatics-QC” more of Ifat samples, there ar
 
 It would be good to know more asap, as this may help instruct my next “controls” for troubleshooting this problem. For the time being, this would at least use some of Yanping and Ifat samples to repeat the SMARTerv3/Nextera-XT processing, but perhaps include Simon and/or Anja samples, if these Simon/Anja samples do not have the Ifat sample problems? Using possibly the same SMARTerv3 kit that was used for Simon+Anja samples?
 
- 
+# samples for analysis
+
+all of JB7
+
+JB6_N702_S502 (= JH8_B2),
+
+JB6_N701_S503 (= GM1_C1),
+
+JB6_N704_S503 (= GM4_C4),
+
+JB6_N702_S504 (= JCK_82),
+
+JB6_N705_S504 (= JH8_D5), and
+
+JB6_N706_S504 (= YPG-9_D6)
+
+
+JB8-N703-S503 (IG27_C3) __ 
+
+
