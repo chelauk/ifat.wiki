@@ -293,6 +293,28 @@ processing rdsh/R_MT1_33.sorted.unique.bam ... Finished
 |TES_down_5kb        |127730472           |481509              |3.77 |
 |TES_down_10kb       |227659677           |679466              |2.98 |
 
+
+### Using JB6-D6_S24
+
+|Summary||
+|---|---|
+|Total Reads  |                  24465458  |
+|Total Tags  |                   27421073  |
+|Total Assigned Tags       |    24575371 |
+|Group               |Total_bases         |Tag_count           |Tags/Kb|
+|--------------------|--------------------|--------------------|----------|  
+|CDS_Exons       |    38597831          |  8676355       |      224.79|
+|5'UTR_Exons       |  17899861         |   738663        |      41.27    |
+|3'UTR_Exons       |  40840862           | 4258645        |     104.27|
+|Introns           |  1314525783         | 10146644        |    7.72|
+|TSS_up_1kb        |  28450585           | 50607           |    1.78|
+|TSS_up_5kb        |  127192599          | 149552       |       1.18|
+|TSS_up_10kb       |  231546606          | 251337        |      1.09|
+|TES_down_1kb      |  29649117           | 113066         |     3.81|
+|TES_down_5kb      |  127730472          | 354458          |    2.78|
+|TES_down_10kb     |  227659677          | 503727           |   2.21|
+
+
 ## Notes from John
 
 ###  no difference in QC between Yanping and Ifat project samples.
