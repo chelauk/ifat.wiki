@@ -71,6 +71,31 @@ processing rdsh/R_MT1_33.sorted.unique.bam ... Finished
 |TES_down_10kb      | 159715494        |   1587977           |  9.94     |         
 
 
+   chela yanping$ read_distribution.py -i rdsh/R_MM2_19.sorted.unique.bam -r hg19.bed
+processing hg19.bed ... Done
+Warning: The index file is older than the data file: rdsh/R_MM2_19.sorted.unique.bam.bai
+processing rdsh/R_MM2_19.sorted.unique.bam ... Finished
+
+|Summary||
+|---|---|
+|Total Reads   |                22276830|
+|Total Tags    |                25339911|
+|Total Assigned Tags  |         24056357 |
+
+|Group               |Total_bases        | Tag_count          | Tags/Kb|
+|--------------------|--------------------|--------------------|---------|  
+|CDS_Exons           |35367275           | 8668989             |245.11|
+|5'UTR_Exons         |13178587            |1023381             |77.65|
+|3'UTR_Exons         |35013574            |4330268             |123.67|
+|Introns             |1258468893          |8721655             |6.93|
+|TSS_up_1kb          |19441024            |100973              |5.19|
+|TSS_up_5kb          |88270261            |224836              |2.55|
+|TSS_up_10kb         |162427312           |293112              |1.80|
+|TES_down_1kb        |20694477            |213596              |10.32|
+|TES_down_5kb        |89389696            |714923              |8.00|
+|TES_down_10kb       |159715494           |1018952             |6.38|
+
+
 ## Project JB7
 
 ### using JB7-B1-IG-13_S35
