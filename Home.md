@@ -163,6 +163,7 @@ processing rdsh/R_MT1_33.sorted.unique.bam ... Finished
 
 
 ### Using JB7-A9-IG-9_S5
+
 |Summary||
 |---|---|
 |Total Reads|                   22281168|
@@ -206,8 +207,9 @@ processing rdsh/R_MT1_33.sorted.unique.bam ... Finished
 
 ### Using JB8-C3-IG-27_S7
 
+|Summary||
+|---|---|
 |Total Reads                   |42081572|
-|------------------------------|--------|
 |Total Tags                    |45845199|
 |Total Assigned Tags           |36006515|
 
@@ -223,6 +225,51 @@ processing rdsh/R_MT1_33.sorted.unique.bam ... Finished
 |TES_down_1kb        |29649117            |223605              |7.54      |        
 |TES_down_5kb        |127730472           |843472              |6.60      |        
 |TES_down_10kb       |227659677           |1361439             |5.98      |
+
+
+### Using JB6-B2_S8
+
+|Summary||
+|---|---|
+|Total Reads         |          35533319|
+|Total Tags     |               42940171|
+|Total Assigned Tags  |         38588640|
+
+|Group               |Total_bases         |Tag_count           |Tags/Kb   |
+|--------------------|--------------------|--------------------|----------|   
+|CDS_Exons           |38597831            |21548149            |558.27|
+|5'UTR_Exons        | 17899861            |1241078            | 69.33|
+|3'UTR_Exons        |40840862            |8374576             |205.05|
+|Introns             |1314525783         | 6519249            | 4.96|
+|TSS_up_1kb          |28450585            |91003               |3.20|
+|TSS_up_5kb          |127192599           |191630              |1.51|
+|TSS_up_10kb         |231546606           |271494              |1.17|
+|TES_down_1kb        |29649117            |168889              |5.70|
+|TES_down_5kb        |127730472           |470442              |3.68|
+|TES_down_10kb       |227659677           |634094              |2.79|
+
+
+### Using JB6-D2_S20
+
+|Summary||
+|---|---|
+|Total Reads                  | 1156205|
+|Total Tags  |                 | 1467295|
+|Total Assigned Tags           |1364446|
+
+|Group               |Total_bases         |Tag_count           |Tags/Kb |
+|--------------------|--------------------|--------------------|----------|  
+|CDS_Exons          | 38597831      |      881304            |  22.83|
+|5'UTR_Exons       | 17899861         |  32143              | 1.80|
+|3'UTR_Exons        | 40840862         |   301218            |  7.38|
+|Introns            | 1314525783        |  112618             | 0.09|
+|TSS_up_1kb         | 28450585           | 1117                |0.04|
+|TSS_up_5kb         | 127192599           |4957           |     0.04|
+|TSS_up_10kb        | 231546606          | 9266            |    0.04|
+|TES_down_1kb       | 29649117           | 9180             |   0.31|
+|TES_down_5kb       | 127730472          | 25274             |  0.20|
+|TES_down_10kb      | 227659677          | 27897              | 0.12|
+
 
 ## Notes from John
 
