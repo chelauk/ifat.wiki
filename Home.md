@@ -279,7 +279,7 @@ processing rdsh/R_MM2_19.sorted.unique.bam ... Finished
 |Summary||
 |---|---|
 |Total Reads                  | 1156205|
-|Total Tags  |                 | 1467295|
+|Total Tags  |                 1467295|
 |Total Assigned Tags           |1364446|
 
 |Group               |Total_bases         |Tag_count           |Tags/Kb |
